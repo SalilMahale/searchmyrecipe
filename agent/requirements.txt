@@ -1,0 +1,3 @@
+requests>=2.31
+anthropic>=0.40       # agent_claude.py
+google-genai>=1.0     # agent.py (Gemini)

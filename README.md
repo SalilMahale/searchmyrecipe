@@ -52,5 +52,8 @@ API docs: http://127.0.0.1:8000/docs
 Use the **Add recipe** tab (re-indexes in the background), or:
 Append to `data/custom_recipes.json` (see the field names in `ir/corpus.py::load_custom`) and re-run `python scripts/build_index.py` (embeddings are re-encoded automatically when the collection changes).
 
+## AI agent (chat with the search engine)
+`agent/` contains a tool-calling LLM agent that uses this engine's `/search` and `/pantry` endpoints as tools, so you can ask things like *"I have potatoes and paneer, what can I make in 30 minutes?"* There are two versions of the same agent loop: **Claude** (`agent/agent_claude.py`) and **Gemini** (`agent/agent.py`). See [agent/README.md](agent/README.md).
+
 ## Status
 Complete (Phases 0–7). Group to-do: review `data/eval_queries.json` and set `reviewed: true`.
