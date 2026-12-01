@@ -1,6 +1,8 @@
 # SearchMyRecipe — an explainable recipe retrieval system
 
-IR project, BE CMPN B, Group B6 (Salil Mahale, Winner Marvi, Sufiyan Mithawala), SFIT / Mumbai University, CSDC 7023.
+Information Retrieval Project
+
+by: Salil Mahale
 
 ## Run it
 
